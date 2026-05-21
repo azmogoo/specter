@@ -1,0 +1,27 @@
+# Binaries
+/specter
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test
+*.test
+*.out
+coverage.out
+
+# Go workspace
+go.work
+go.work.sum
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Captures (local only)
+*.pcap
+*.pcapng
